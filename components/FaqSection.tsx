@@ -47,7 +47,7 @@ export default function FaqSection({
           {items
             ? items.map((item, index) => {
               const isOpen =
-                item.open !== undefined ? item.open : index === 0;
+                item.open !== undefined ? item.open : index === -1;
               return (
                 <details key={index} open={isOpen ? true : undefined}>
                   <summary>{item.question}</summary>
