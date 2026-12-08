@@ -234,134 +234,43 @@ export default function Page() {
         <section className="section-spacing">
           <div className="container">
             <div className="svlist">
+
               <Link
                 className="service-row"
-                href="/school-college-transport"
-                style={{ "--c": "var(--sky)" } as React.CSSProperties}
+                href="/send-transport"
+                style={{ "--c": "var(--pink)" } as React.CSSProperties}
               >
                 <Image
-                  src="/images/pupils-walking-to-school-transport.jpg"
-                  alt="Pupils with backpacks walking towards their school transport"
+                  src="/images/boy-in-wheelchair-with-basketball.jpg"
+                  alt="Boy in a wheelchair holding a basketball and smiling"
                   loading="lazy"
                   width={370}
                   height={240}
                 />
                 <div>
-                  <h3>Schools, trusts and colleges</h3>
+                  <h3>SEND and additional needs</h3>
                   <p>
-                    Regular runs to primary, secondary, special and independent
-                    schools, academies and colleges, plus minibuses for trips.
+                    Passenger assistants, written travel plans and a consistent
+                    team for children and adults with SEND.
                   </p>
                   <div className="for">
                     <span>For</span>
                     <i>Parents and carers</i>
-                    <i>Schools and trusts</i>
-                    <i>Colleges</i>
+                    <i>Schools and SEN units</i>
+                    <i>Care providers</i>
                   </div>
                   <ul>
                     <li>
                       <img src="/services/icons/greenCheck.svg" alt="" className="check-icon" />
-                      The same face at the door each day
+                      Support from a trained assistant
                     </li>
                     <li>
                       <img src="/services/icons/greenCheck.svg" alt="" className="check-icon" />
-                      Fits school start and finish times
+                      A written travel plan
                     </li>
                     <li>
                       <img src="/services/icons/greenCheck.svg" alt="" className="check-icon" />
-                      Minibus for trips and fixtures
-                    </li>
-                  </ul>
-                  <em>
-                    Find out more{" "}
-                    <svg className="icon">
-                      <use href="#i-arrow" />
-                    </svg>
-                  </em>
-                </div>
-              </Link>
-              <Link
-                className="service-row"
-                href="/adult-social-care-transport"
-                style={{ "--c": "var(--slate)" } as React.CSSProperties}
-              >
-                <Image
-                  src="/images/carers-with-older-woman-in-wheelchair.jpg"
-                  alt="Two carers smiling with an older woman in a wheelchair"
-                  loading="lazy"
-                  width={370}
-                  height={240}
-                />
-                <div>
-                  <h3>Adults and social care</h3>
-                  <p>
-                    Weekly day-centre routes, medical appointments and outings
-                    for adults and care home residents.
-                  </p>
-                  <div className="for">
-                    <span>For</span>
-                    <i>Care homes</i>
-                    <i>Social care providers</i>
-                    <i>Adults and families</i>
-                  </div>
-                  <ul>
-                    <li>
-                      <img src="/services/icons/greenCheck.svg" alt="" className="check-icon" />
-                      Weekly routes or single trips
-                    </li>
-                    <li>
-                      <img src="/services/icons/greenCheck.svg" alt="" className="check-icon" />
-                      Accessible vehicles on every booking
-                    </li>
-                    <li>
-                      <img src="/services/icons/greenCheck.svg" alt="" className="check-icon" />
-                      HCAs available
-                    </li>
-                  </ul>
-                  <em>
-                    Find out more{" "}
-                    <svg className="icon">
-                      <use href="#i-arrow" />
-                    </svg>
-                  </em>
-                </div>
-              </Link>
-              <Link
-                className="service-row"
-                href="/group-travel"
-                style={{ "--c": "var(--cyan)" } as React.CSSProperties}
-              >
-                <Image
-                  src="/images/teenagers-on-group-day-out.jpg"
-                  alt="Group of smiling teenagers on a day out"
-                  loading="lazy"
-                  width={370}
-                  height={240}
-                />
-                <div>
-                  <h3>Group travel and events</h3>
-                  <p>
-                    Our new 16-seater minibus and wider fleet for class trips,
-                    fixtures, proms and celebrations.
-                  </p>
-                  <div className="for">
-                    <span>For</span>
-                    <i>Schools and trusts</i>
-                    <i>Families and groups</i>
-                    <i>Clubs and care homes</i>
-                  </div>
-                  <ul>
-                    <li>
-                      <img src="/services/icons/greenCheck.svg" alt="" className="check-icon" />
-                      16 seats per minibus
-                    </li>
-                    <li>
-                      <img src="/services/icons/greenCheck.svg" alt="" className="check-icon" />
-                      Extra vehicles for big groups
-                    </li>
-                    <li>
-                      <img src="/services/icons/greenCheck.svg" alt="" className="check-icon" />
-                      Accessible seating
+                      Female drivers if you prefer
                     </li>
                   </ul>
                   <em>
@@ -420,40 +329,40 @@ export default function Page() {
               </Link>
               <Link
                 className="service-row"
-                href="/send-transport"
-                style={{ "--c": "var(--pink)" } as React.CSSProperties}
+                href="/adult-social-care-transport-service-page"
+                style={{ "--c": "var(--slate)" } as React.CSSProperties}
               >
                 <Image
-                  src="/images/boy-in-wheelchair-with-basketball.jpg"
-                  alt="Boy in a wheelchair holding a basketball and smiling"
+                  src="/images/carers-with-older-woman-in-wheelchair.jpg"
+                  alt="Two carers smiling with an older woman in a wheelchair"
                   loading="lazy"
                   width={370}
                   height={240}
                 />
                 <div>
-                  <h3>SEND and additional needs</h3>
+                  <h3>Adults and social care</h3>
                   <p>
-                    Passenger assistants, written travel plans and a consistent
-                    team for children and adults with SEND.
+                    Weekly day-centre routes, medical appointments and outings
+                    for adults and care home residents.
                   </p>
                   <div className="for">
                     <span>For</span>
-                    <i>Parents and carers</i>
-                    <i>Schools and SEN units</i>
-                    <i>Care providers</i>
+                    <i>Care homes</i>
+                    <i>Social care providers</i>
+                    <i>Adults and families</i>
                   </div>
                   <ul>
                     <li>
                       <img src="/services/icons/greenCheck.svg" alt="" className="check-icon" />
-                      Support from a trained assistant
+                      Weekly routes or single trips
                     </li>
                     <li>
                       <img src="/services/icons/greenCheck.svg" alt="" className="check-icon" />
-                      A written travel plan
+                      Accessible vehicles on every booking
                     </li>
                     <li>
                       <img src="/services/icons/greenCheck.svg" alt="" className="check-icon" />
-                      Female drivers if you prefer
+                      HCAs available
                     </li>
                   </ul>
                   <em>
@@ -464,6 +373,101 @@ export default function Page() {
                   </em>
                 </div>
               </Link>
+              <Link
+                className="service-row"
+                href="/school-college-transport"
+                style={{ "--c": "var(--sky)" } as React.CSSProperties}
+              >
+                <Image
+                  src="/images/pupils-walking-to-school-transport.jpg"
+                  alt="Pupils with backpacks walking towards their school transport"
+                  loading="lazy"
+                  width={370}
+                  height={240}
+                />
+                <div>
+                  <h3>Schools, trusts and colleges</h3>
+                  <p>
+                    Regular runs to primary, secondary, special and independent
+                    schools, academies and colleges, plus minibuses for trips.
+                  </p>
+                  <div className="for">
+                    <span>For</span>
+                    <i>Parents and carers</i>
+                    <i>Schools and trusts</i>
+                    <i>Colleges</i>
+                  </div>
+                  <ul>
+                    <li>
+                      <img src="/services/icons/greenCheck.svg" alt="" className="check-icon" />
+                      The same face at the door each day
+                    </li>
+                    <li>
+                      <img src="/services/icons/greenCheck.svg" alt="" className="check-icon" />
+                      Fits school start and finish times
+                    </li>
+                    <li>
+                      <img src="/services/icons/greenCheck.svg" alt="" className="check-icon" />
+                      Minibus for trips and fixtures
+                    </li>
+                  </ul>
+                  <em>
+                    Find out more{" "}
+                    <svg className="icon">
+                      <use href="#i-arrow" />
+                    </svg>
+                  </em>
+                </div>
+              </Link>
+
+              <Link
+                className="service-row"
+                href="/group-travel"
+                style={{ "--c": "var(--cyan)" } as React.CSSProperties}
+              >
+                <Image
+                  src="/images/teenagers-on-group-day-out.jpg"
+                  alt="Group of smiling teenagers on a day out"
+                  loading="lazy"
+                  width={370}
+                  height={240}
+                />
+                <div>
+                  <h3>Group travel and events</h3>
+                  <p>
+                    Our new 16-seater minibus and wider fleet for class trips,
+                    fixtures, proms and celebrations.
+                  </p>
+                  <div className="for">
+                    <span>For</span>
+                    <i>Schools and trusts</i>
+                    <i>Families and groups</i>
+                    <i>Clubs and care homes</i>
+                  </div>
+                  <ul>
+                    <li>
+                      <img src="/services/icons/greenCheck.svg" alt="" className="check-icon" />
+                      16 seats per minibus
+                    </li>
+                    <li>
+                      <img src="/services/icons/greenCheck.svg" alt="" className="check-icon" />
+                      Extra vehicles for big groups
+                    </li>
+                    <li>
+                      <img src="/services/icons/greenCheck.svg" alt="" className="check-icon" />
+                      Accessible seating
+                    </li>
+                  </ul>
+                  <em>
+                    Find out more{" "}
+                    <svg className="icon">
+                      <use href="#i-arrow" />
+                    </svg>
+                  </em>
+                </div>
+              </Link>
+
+
             </div>
           </div>
         </section>

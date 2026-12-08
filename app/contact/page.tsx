@@ -193,13 +193,7 @@ export default async function Page({
                     <b>Office hours</b>Monday to Friday, 7am to 5pm
                   </span>
                 </div>
-                <div>
-                  <Image src="/contact/icons/Replytime.svg" alt="Reply time" width={24} height={24} />
-                  <span>
-                    <b>Reply time</b>Within{" "}
-                    <mark className="tbc">[one working day]</mark>
-                  </span>
-                </div>
+
                 <div>
                   <Image src="/contact/icons/Lookingforwork.svg" alt="Looking for work?" width={24} height={24} />
                   <span>
@@ -570,10 +564,7 @@ export default async function Page({
               question: "How can I reach you outside office hours?",
               answer: (
                 <>
-                  Email us at any time and we’ll reply when the office opens at
-                  7am. Families on an active route are given a direct number for
-                  the morning and afternoon runs.{" "}
-                  <mark className="tbc">[Confirm]</mark>
+                  Email us at any time and we'll reply when the office opens at 7am. Families on an active route are given a direct number for the morning and afternoon runs.
                 </>
               ),
             },

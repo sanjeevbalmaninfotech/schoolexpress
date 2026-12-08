@@ -210,70 +210,63 @@ export default function Page() {
                 <p>Two ways to join the team behind every journey.</p>
               </div>
             </div>
-              <div className="roles [&_dt]:normal-case! [&_dt]:tracking-normal!">
-                <article className="role">
-                  <h3>Drivers</h3>
-                  <dl>
-                    <div>
-                      <dt>What you’ll do</dt>
-                      <dd>
-                        Drive regular school, college, care and group routes,
-                        getting to know your passengers and keeping every journey
-                        safe and calm.
-                      </dd>
-                    </div>
-                    <div>
-                      <dt>What you’ll need</dt>
-                      <dd>
-                        A full UK licence held for{" "}
-                        <mark className="tbc">[X]</mark>+ years, and a private
-                        hire badge, or we’ll help you get one.
-                      </dd>
-                    </div>
-                    <div>
-                      <dt>What you’ll get</dt>
-                      <dd>
-                        Paid training and enhanced DBS check, regular routes and a
-                        supportive office team.
-                      </dd>
-                    </div>
-                  </dl>
-                  <a className="btn btn-primary" href="#apply">
-                    Apply to drive
-                  </a>
-                </article>
-                <article className="role">
-                  <h3>Passenger assistants</h3>
-                  <dl>
-                    <div>
-                      <dt>What you’ll do</dt>
-                      <dd>
-                        Travel with passengers who need extra support, helping
-                        them feel safe, settled and comfortable from pick-up to
-                        drop-off.
-                      </dd>
-                    </div>
-                    <div>
-                      <dt>What you’ll need</dt>
-                      <dd>
-                        A caring, patient and reliable nature. No driving licence
-                        needed.
-                      </dd>
-                    </div>
-                    <div>
-                      <dt>What you’ll get</dt>
-                      <dd>
-                        Paid SEND and safeguarding training, with opportunities to
-                        train in first aid and epilepsy buccal medication.
-                      </dd>
-                    </div>
-                  </dl>
-                  <a className="btn btn-primary" href="#apply">
-                    Apply to assist
-                  </a>
-                </article>
-              </div>
+            <div className="roles [&_dt]:normal-case! [&_dt]:tracking-normal!">
+              <article className="role">
+                <h3>Drivers</h3>
+                <dl>
+                  <div>
+                    <dt>What you’ll do</dt>
+                    <dd>
+                      Drive regular school, college, care and group routes,
+                      getting to know your passengers and keeping every journey
+                      safe and calm.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>What you’ll need</dt>
+                    <dd>
+                      A full UK licence held for 1 full year, and a private hire badge, or
+                      we'll help you get one.
+                    </dd>
+                  </div>
+
+                </dl>
+                <a className="btn btn-primary" href="#apply">
+                  Apply to drive
+                </a>
+              </article>
+              <article className="role">
+                <h3>Passenger assistants</h3>
+                <dl>
+                  <div>
+                    <dt>What you’ll do</dt>
+                    <dd>
+                      Travel with passengers who need extra support, helping
+                      them feel safe, settled and comfortable from pick-up to
+                      drop-off.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>What you’ll need</dt>
+                    <dd>
+                      A caring, patient and reliable nature. No driving licence
+                      needed.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>What you’ll get</dt>
+                    <dd>
+                      Paid SEND and safeguarding training, with opportunities to
+                      train in first aid and epilepsy buccal medication.
+                    </dd>
+                  </div>
+                </dl>
+                <a className="btn btn-primary" href="#apply">
+                  Apply to assist
+                </a>
+              </article>
             </div>
+          </div>
         </section>
         <section className="section-spacing section-band">
           <div className="container">

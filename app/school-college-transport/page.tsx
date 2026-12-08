@@ -641,32 +641,6 @@ export default function Page() {
               </Link>
               <Link
                 className="sv"
-                href="/group-travel"
-                style={{ "--c": "var(--cyan)" } as React.CSSProperties}
-              >
-                <Image
-                  src="/images/teenagers-on-group-day-out.jpg"
-                  alt="Group of smiling teenagers on a day out"
-                  width={370}
-                  height={240}
-                  loading="lazy"
-                />
-                <div>
-                  <b>Group travel and events</b>
-                  <span>
-                    A driver and minibus for your next class trip or away
-                    fixture.
-                  </span>
-                  <em>
-                    Find out more{" "}
-                    <svg className="icon">
-                      <use href="#i-arrow" />
-                    </svg>
-                  </em>
-                </div>
-              </Link>
-              <Link
-                className="sv"
                 href="/adult-social-care-transport"
                 style={{ "--c": "var(--slate)" } as React.CSSProperties}
               >
@@ -691,6 +665,33 @@ export default function Page() {
                   </em>
                 </div>
               </Link>
+              <Link
+                className="sv"
+                href="/group-travel"
+                style={{ "--c": "var(--cyan)" } as React.CSSProperties}
+              >
+                <Image
+                  src="/images/teenagers-on-group-day-out.jpg"
+                  alt="Group of smiling teenagers on a day out"
+                  width={370}
+                  height={240}
+                  loading="lazy"
+                />
+                <div>
+                  <b>Group travel and events</b>
+                  <span>
+                    A driver and minibus for your next class trip or away
+                    fixture.
+                  </span>
+                  <em>
+                    Find out more{" "}
+                    <svg className="icon">
+                      <use href="#i-arrow" />
+                    </svg>
+                  </em>
+                </div>
+              </Link>
+
             </div>
           </div>
         </section>

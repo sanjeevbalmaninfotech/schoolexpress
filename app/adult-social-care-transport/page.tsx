@@ -546,10 +546,7 @@ export default function Page() {
               answer: (
                 <>
                   Yes. Tell us the appointment time and address, and we’ll plan
-                  the pick-up so there’s no rush.{" "}
-                  <mark className="tbc">
-                    [Confirm whether drivers wait during appointments]
-                  </mark>
+                  the pick-up so there’s no rush.
                 </>
               ),
             },
@@ -593,58 +590,6 @@ export default function Page() {
             <div className="svc5">
               <Link
                 className="sv"
-                href="/wheelchair-accessible-transport"
-                style={{ "--c": "var(--green)" } as React.CSSProperties}
-              >
-                <Image
-                  src="/images/wheelchair-user-boarding-van-ramp.jpg"
-                  alt="Wheelchair user boarding a van by its ramp"
-                  width={370}
-                  height={240}
-                  loading="lazy"
-                />
-                <div>
-                  <b>Wheelchair accessible</b>
-                  <span>
-                    Accessible vehicles with secure restraints for residents who
-                    stay in their chair.
-                  </span>
-                  <em>
-                    Find out more{" "}
-                    <svg className="icon">
-                      <use href="#i-arrow" />
-                    </svg>
-                  </em>
-                </div>
-              </Link>
-              <Link
-                className="sv"
-                href="/group-travel"
-                style={{ "--c": "var(--cyan)" } as React.CSSProperties}
-              >
-                <Image
-                  src="/images/teenagers-on-group-day-out.jpg"
-                  alt="Group of smiling teenagers on a day out"
-                  width={370}
-                  height={240}
-                  loading="lazy"
-                />
-                <div>
-                  <b>Group travel and events</b>
-                  <span>
-                    Minibus outings for residents, from garden centres to the
-                    seaside.
-                  </span>
-                  <em>
-                    Find out more{" "}
-                    <svg className="icon">
-                      <use href="#i-arrow" />
-                    </svg>
-                  </em>
-                </div>
-              </Link>
-              <Link
-                className="sv"
                 href="/send-transport"
                 style={{ "--c": "var(--pink)" } as React.CSSProperties}
               >
@@ -660,6 +605,32 @@ export default function Page() {
                   <span>
                     Specialist transport for younger people with learning
                     disabilities or autism.
+                  </span>
+                  <em>
+                    Find out more{" "}
+                    <svg className="icon">
+                      <use href="#i-arrow" />
+                    </svg>
+                  </em>
+                </div>
+              </Link>
+              <Link
+                className="sv"
+                href="/wheelchair-accessible-transport"
+                style={{ "--c": "var(--green)" } as React.CSSProperties}
+              >
+                <Image
+                  src="/images/wheelchair-user-boarding-van-ramp.jpg"
+                  alt="Wheelchair user boarding a van by its ramp"
+                  width={370}
+                  height={240}
+                  loading="lazy"
+                />
+                <div>
+                  <b>Wheelchair accessible</b>
+                  <span>
+                    Accessible vehicles with secure restraints for residents who
+                    stay in their chair.
                   </span>
                   <em>
                     Find out more{" "}
@@ -695,6 +666,34 @@ export default function Page() {
                   </em>
                 </div>
               </Link>
+              <Link
+                className="sv"
+                href="/group-travel"
+                style={{ "--c": "var(--cyan)" } as React.CSSProperties}
+              >
+                <Image
+                  src="/images/teenagers-on-group-day-out.jpg"
+                  alt="Group of smiling teenagers on a day out"
+                  width={370}
+                  height={240}
+                  loading="lazy"
+                />
+                <div>
+                  <b>Group travel and events</b>
+                  <span>
+                    Minibus outings for residents, from garden centres to the
+                    seaside.
+                  </span>
+                  <em>
+                    Find out more{" "}
+                    <svg className="icon">
+                      <use href="#i-arrow" />
+                    </svg>
+                  </em>
+                </div>
+              </Link>
+
+
             </div>
           </div>
         </section>

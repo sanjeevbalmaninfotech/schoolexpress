@@ -271,11 +271,11 @@ export default function Page() {
               </li>
               <li>
                 <img src="/home/eduSection/Enhancedchecks.svg" alt="" className="icon" />
-                Enhanced DBS checks for every driver and assistant
+                Enhanced DBS checks for every driver and passenger assistant
               </li>
               <li>
                 <img src="/home/eduSection/users.svg" alt="" className="icon" />
-                SEND and safeguarding training for all staff
+                SEND, Safeguarding and disability awareness training
               </li>
               <li>
                 <img src="/home/eduSection/Regularservicing.svg" alt="" className="icon" />
@@ -402,17 +402,19 @@ export default function Page() {
                     loading="lazy"
                   />
                 </div>
-                <div className="body">
+                <div className="p-5">
                   <span className="type">Wheelchair accessible</span>
                   <h3>Peugeot Boxer</h3>
                   <dl>
                     <dt>Seats</dt>
                     <dd>
-                      <mark className="tbc">TBC</mark>
+                      <span> 8</span>
                     </dd>
                     <dt>Wheelchairs</dt>
                     <dd>
-                      <mark className="tbc">TBC</mark>
+                      <span className="block text-[12px]">1+6 normal</span>
+                      <span className="block text-[12px]">2+4 normal</span>
+                      <span className="block text-[12px]">3+2 normal</span>
                     </dd>
                   </dl>
                   <p>Ramp or lift access for wheelchair users</p>
@@ -428,7 +430,7 @@ export default function Page() {
                     loading="lazy"
                   />
                 </div>
-                <div className="body">
+                <div className="p-5">
                   <span className="type">Minibus</span>
                   <h3>
                     16-seater minibus <span className="tag">New</span>
@@ -438,7 +440,10 @@ export default function Page() {
                     <dd>16</dd>
                     <dt>Wheelchairs</dt>
                     <dd>
-                      <mark className="tbc">TBC</mark>
+                      <span className="block text-[12px]">1+14 normal</span>
+                      <span className="block text-[12px]">2+12 normal</span>
+                      <span className="block text-[12px]">3+10 normal</span>
+
                     </dd>
                   </dl>
                   <p>School trips, fixtures and larger routes</p>
@@ -808,8 +813,7 @@ export default function Page() {
             <div>
               <h2>Get a quote or ask a question</h2>
               <p style={{ color: "var(--ink2)", marginTop: "16px" }}>
-                Quotes are free, with no obligation. We reply to every enquiry
-                within <mark className="tbc">[one working day]</mark>.
+                Quotes are free, with no obligation.
               </p>
               <div className="cl">
                 <div>

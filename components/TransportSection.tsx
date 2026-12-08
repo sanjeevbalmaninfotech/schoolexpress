@@ -26,15 +26,20 @@ const TAGS = [
 
 const CARDS = [
   {
-    // "C:\repos\schoolexpress\public\home\images\Schooltrustsand.jpg"
-    href: "/school-college-transport",
-    src: "/home/images/Schooltrustsand.jpg",
-    alt: "Pupils with backpacks walking towards their school transport",
-    title: "Schools, trusts and colleges",
-    text: "Daily home-to-school and college runs, booked by families, schools, trusts and colleges.",
-    color: "#67BDF5",
-  },
-  {
+    href: "/send-transport",
+    src: "/home/images/additional.jpg",
+    alt: "Trained passenger assistants and journeys planned around each passenger's needs.",
+    title: "SEND and additional needs",
+    text: "Trained passenger assistants and journeys planned around each passenger's needs.",
+    color: "#F59E9A",
+  }, {
+    href: "/wheelchair-accessible-transport",
+    src: "/home/images/Wheelchairaccessible.jpg",
+    alt: "Wheelchair user boarding a van by its ramp",
+    title: "Wheelchair accessible",
+    text: "20+ accessible vehicles, the largest fleet in our area, for wheelchair users of any age and any journey.",
+    color: "#0E9150",
+  }, {
     href: "/adult-social-care-transport", // adultsandsocialcare
     src: "/home/images/adultsandsocialcare.jpg",
     alt: "Two carers smiling with an older woman in a wheelchair",
@@ -43,6 +48,16 @@ const CARDS = [
     color: "#8FA9BE",
   },
   {
+    // "C:\repos\schoolexpress\public\home\images\Schooltrustsand.jpg"
+    href: "/school-college-transport",
+    src: "/home/images/Schooltrustsand.jpg",
+    alt: "Pupils with backpacks walking towards their school transport",
+    title: "Schools, trusts and colleges",
+    text: "Daily home-to-school and college runs, booked by families, schools, trusts and colleges.",
+    color: "#67BDF5",
+  },
+
+  {
     href: "/group-travel",
     src: "/home/images/grouptravel.jpg",
     alt: "Group of smiling teenagers on a day out",
@@ -50,22 +65,8 @@ const CARDS = [
     text: "Minibus travel for school trips, sports fixtures, proms and outings.",
     color: "#0BAFC9",
   },
-  {
-    href: "/wheelchair-accessible-transport",
-    src: "/home/images/Wheelchairaccessible.jpg",
-    alt: "Wheelchair user boarding a van by its ramp",
-    title: "Wheelchair accessible",
-    text: "20+ accessible vehicles, the largest fleet in our area, for wheelchair users of any age and any journey.",
-    color: "#0E9150",
-  },
-  {
-    href: "/send-transport",
-    src: "/home/images/additional.jpg",
-    alt: "Boy in a wheelchair holding a basketball and smiling",
-    title: "SEND and additional needs",
-    text: "Trained passenger assistants and journeys planned around each passenger's needs.",
-    color: "#F59E9A",
-  },
+
+
 ];
 
 function ArrowRight({ className = "" }: { className?: string }) {

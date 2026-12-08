@@ -627,32 +627,6 @@ export default function Page() {
               </Link>
               <Link
                 className="sv"
-                href="/school-college-transport"
-                style={{ "--c": "var(--sky)" } as React.CSSProperties}
-              >
-                <Image
-                  src="/images/pupils-walking-to-school-transport.jpg"
-                  alt="Pupils with backpacks walking towards their school transport"
-                  width={370}
-                  height={240}
-                  loading="lazy"
-                />
-                <div>
-                  <b>Schools, trusts and colleges</b>
-                  <span>
-                    Daily runs for siblings and classmates, booked alongside a
-                    SEND route.
-                  </span>
-                  <em>
-                    Find out more{" "}
-                    <svg className="icon">
-                      <use href="#i-arrow" />
-                    </svg>
-                  </em>
-                </div>
-              </Link>
-              <Link
-                className="sv"
                 href="/adult-social-care-transport"
                 style={{ "--c": "var(--slate)" } as React.CSSProperties}
               >
@@ -677,6 +651,33 @@ export default function Page() {
                   </em>
                 </div>
               </Link>
+              <Link
+                className="sv"
+                href="/school-college-transport"
+                style={{ "--c": "var(--sky)" } as React.CSSProperties}
+              >
+                <Image
+                  src="/images/pupils-walking-to-school-transport.jpg"
+                  alt="Pupils with backpacks walking towards their school transport"
+                  width={370}
+                  height={240}
+                  loading="lazy"
+                />
+                <div>
+                  <b>Schools, trusts and colleges</b>
+                  <span>
+                    Daily runs for siblings and classmates, booked alongside a
+                    SEND route.
+                  </span>
+                  <em>
+                    Find out more{" "}
+                    <svg className="icon">
+                      <use href="#i-arrow" />
+                    </svg>
+                  </em>
+                </div>
+              </Link>
+
               <Link
                 className="sv"
                 href="/group-travel"

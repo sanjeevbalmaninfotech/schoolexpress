@@ -603,32 +603,6 @@ export default function Page() {
             <div className="svc5">
               <Link
                 className="sv"
-                href="/adult-social-care-transport"
-                style={{ "--c": "var(--slate)" } as React.CSSProperties}
-              >
-                <Image
-                  src="/images/carers-with-older-woman-in-wheelchair.jpg"
-                  alt="Two carers smiling with an older woman in a wheelchair"
-                  width={370}
-                  height={240}
-                  loading="lazy"
-                />
-                <div>
-                  <b>Adults and social care</b>
-                  <span>
-                    Regular, unhurried trips for adults, with time to board and
-                    settle.
-                  </span>
-                  <em>
-                    Find out more{" "}
-                    <svg className="icon">
-                      <use href="#i-arrow" />
-                    </svg>
-                  </em>
-                </div>
-              </Link>
-              <Link
-                className="sv"
                 href="/send-transport"
                 style={{ "--c": "var(--pink)" } as React.CSSProperties}
               >
@@ -655,20 +629,21 @@ export default function Page() {
               </Link>
               <Link
                 className="sv"
-                href="/group-travel"
-                style={{ "--c": "var(--cyan)" } as React.CSSProperties}
+                href="/adult-social-care-transport"
+                style={{ "--c": "var(--slate)" } as React.CSSProperties}
               >
                 <Image
-                  src="/images/teenagers-on-group-day-out.jpg"
-                  alt="Group of smiling teenagers on a day out"
+                  src="/images/carers-with-older-woman-in-wheelchair.jpg"
+                  alt="Two carers smiling with an older woman in a wheelchair"
                   width={370}
                   height={240}
                   loading="lazy"
                 />
                 <div>
-                  <b>Group travel and events</b>
+                  <b>Adults and social care</b>
                   <span>
-                    Days out where wheelchair users and friends travel together.
+                    Regular, unhurried trips for adults, with time to board and
+                    settle.
                   </span>
                   <em>
                     Find out more{" "}
@@ -704,6 +679,32 @@ export default function Page() {
                   </em>
                 </div>
               </Link>
+              <Link
+                className="sv"
+                href="/group-travel"
+                style={{ "--c": "var(--cyan)" } as React.CSSProperties}
+              >
+                <Image
+                  src="/images/teenagers-on-group-day-out.jpg"
+                  alt="Group of smiling teenagers on a day out"
+                  width={370}
+                  height={240}
+                  loading="lazy"
+                />
+                <div>
+                  <b>Group travel and events</b>
+                  <span>
+                    Days out where wheelchair users and friends travel together.
+                  </span>
+                  <em>
+                    Find out more{" "}
+                    <svg className="icon">
+                      <use href="#i-arrow" />
+                    </svg>
+                  </em>
+                </div>
+              </Link>
+
             </div>
           </div>
         </section>
